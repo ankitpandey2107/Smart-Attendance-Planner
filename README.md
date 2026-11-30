@@ -2,6 +2,9 @@
 2026CSAE100 - Computational Thinking and Programming | Section 40
 Team: Ankit Pandey (Leader, S26CSEU2850), Krishna Mudgal (S26CSEU2842), Naman (S26CSEU2874)
 
+##  Install
+    pip install matplotlib
+    
 ## Run
     python main.py                 # interactive menu
     python test_attendance.py      # 21 automated tests
