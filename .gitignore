@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/attendance_chart.png
+data/attendance_report.txt
